@@ -1,0 +1,28 @@
+{
+	"folders": [
+		{
+			"path": "../../.."
+		},
+		{
+			"path": "../../../../../Learning/Eva/abe/demoapp"
+		},
+		{
+			"path": "../../../../../Learning/PLP"
+		},
+		{
+			"path": "../../../../AI"
+		},
+		{
+			"path": "../../../../skybook-fullstack"
+		},
+		{
+			"path": "../../../../BhuConfess"
+		},
+		{
+			"path": "../../../../../../../../Downloads/Flight Booking Web App UI (1)"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "PLP"
+	}
+}
